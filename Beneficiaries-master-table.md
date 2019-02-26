@@ -25,30 +25,30 @@ Variables
    - M = Masculino
    - X = Carga Nonato
 10. civilstatus - Estado Civil Cotizante
-   - 0 = Sin Información or beneficiary
-   - 1 = Casada (o)
-   - 2 = Soltera (o)
-   - 3 = Divorciada (o)
-   - 4 = Viuda (o)
+    - 0 = Sin Información or beneficiary
+    - 1 = Casada (o)
+    - 2 = Soltera (o)
+    - 3 = Divorciada (o)
+    - 4 = Viuda (o)
 11. nationality - Nacionalidad Cotizante
-   - 0 = Sin Información or beneficiary
-   - 1 = Chilena
-   - 2 = Extranjera
+    - 0 = Sin Información or beneficiary
+    - 1 = Chilena
+    - 2 = Extranjera
 12. munic - Comuna Cotizante
 13. region - Región Cotizante
 14. coderel - Código Relación
-   - 0 = Cotizante
-   - 1 = Cónyuge
-   - 2 = Padre
-   - 3 = Madre
-   - 4 = Hijo
-   - 5 = Otros
-   - 6 = Conviviente Civil (since 2015)
+    - 0 = Cotizante
+    - 1 = Cónyuge
+    - 2 = Padre
+    - 3 = Madre
+    - 4 = Hijo
+    - 5 = Otros
+    - 6 = Conviviente Civil (since 2015)
 15. typeben - Tipo Beneficiario
-   - 1 = Cotizante titular
-   - 2 = Beneficiario Cotizante.
-   - 3 = Carga Legal
-   - 4 = Carga Médica
+    - 1 = Cotizante titular
+    - 2 = Beneficiario Cotizante.
+    - 3 = Carga Legal
+    - 4 = Carga Médica
 16. validity - Vigencia
-   - S:Sí (cuando el beneficiario tiene vigencia de beneficios)
-   - N:No (cuando el beneficiario aún no tiene vigencia de beneficios)
+    - S:Sí (cuando el beneficiario tiene vigencia de beneficios)
+    - N:No (cuando el beneficiario aún no tiene vigencia de beneficios)
