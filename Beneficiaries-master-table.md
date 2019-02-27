@@ -52,3 +52,10 @@ Variables
 16. validity - Vigencia
     - S:Sí (cuando el beneficiario tiene vigencia de beneficios)
     - N:No (cuando el beneficiario aún no tiene vigencia de beneficios)
+
+Restrictions and consistency
+- Keep if validity == S
+  - Note validity is by isapre, and must check that drops groups of insured, not just the main insured
+- Keys: month, isapre, id_m, id_b
+  - Keep track of dropped families in a month, so that they are dropped from the entire dataset
+- Check that individuals have same dob & gender in different months
