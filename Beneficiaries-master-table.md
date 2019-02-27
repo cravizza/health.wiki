@@ -1,9 +1,10 @@
 Create a master table for the beneficiaries that has the following characteristics:
 
 Keys
+- Month
+- Isapre
 - ID beneficiary (rut beneficiario)
 - ID main insured (rut cotizante)
-- Month
 
 Variables
 1. month - Periodo Información
